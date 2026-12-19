@@ -1,6 +1,6 @@
 ---
 name: sigmaos-avfoundation-maintenance
-description: Maintain SigmaOS-avfoundation (system): avfoundation component
+description: "Maintain SigmaOS-avfoundation (system): avfoundation component"
 ---
 
 # SigmaOS-avfoundation Maintenance & Parity Skill
