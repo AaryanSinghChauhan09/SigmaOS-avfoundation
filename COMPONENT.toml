@@ -7,7 +7,7 @@ description = "avfoundation multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-avfoundation"]
 depends_on = []
 
 [maturity]
