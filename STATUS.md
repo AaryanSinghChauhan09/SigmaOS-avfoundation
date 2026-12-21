@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** avfoundation component
+- **Description:** avfoundation multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-avfoundation` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
