@@ -4,7 +4,7 @@ avfoundation component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-avfoundation`
 - **Maturity:** Implemented
 - **Language:** rust
 
