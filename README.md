@@ -1,6 +1,6 @@
 # SigmaOS-avfoundation
 
-- **Description:** avfoundation component
+- **Description:** avfoundation multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~441 non-empty LOC
 - **Tests:** `tests/` present
